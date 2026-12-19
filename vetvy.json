@@ -4,9 +4,9 @@
  "vetvy": [
   {
    "nazov": "01-web-setup",
-   "pocet": 20,
+   "pocet": 23,
    "od": "2026-10-27T02:24:35+01:00",
-   "do": "2026-12-05T07:04:27+01:00",
+   "do": "2026-12-19T02:06:16+01:00",
    "url": "https://github.com/neear0/team-projekt-5/tree/01-web-setup"
   },
   {
@@ -18,9 +18,9 @@
   },
   {
    "nazov": "02-backend",
-   "pocet": 7,
+   "pocet": 8,
    "od": "2026-12-03T19:54:17+01:00",
-   "do": "2026-12-17T04:20:29+01:00",
+   "do": "2026-12-19T00:43:01+01:00",
    "url": "https://github.com/neear0/team-projekt-5/tree/02-backend"
   },
   {
@@ -46,9 +46,9 @@
   },
   {
    "nazov": "deployment",
-   "pocet": 5,
+   "pocet": 6,
    "od": "2026-12-07T21:33:24+01:00",
-   "do": "2026-12-17T04:20:29+01:00",
+   "do": "2026-12-19T00:43:12+01:00",
    "url": "https://github.com/neear0/team-projekt-5/tree/deployment"
   },
   {
@@ -57,6 +57,13 @@
    "od": "2026-12-18T17:36:40+01:00",
    "do": "2026-12-18T17:36:40+01:00",
    "url": "https://github.com/neear0/team-projekt-5/tree/testovacia-AI-stranka"
+  },
+  {
+   "nazov": "feature/zip-upload",
+   "pocet": 1,
+   "od": "2026-12-19T02:45:50+01:00",
+   "do": "2026-12-19T02:45:50+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/tree/feature/zip-upload"
   }
  ],
  "commity": [
@@ -635,6 +642,79 @@
    "avatar": "https://avatars.githubusercontent.com/u/117754425?v=4",
    "vetva": "testovacia-AI-stranka",
    "rodicia": []
+  },
+  {
+   "sha": "4946056",
+   "sprava": "Nové pravidlá, export reportu a hromadné hodnotenie do CSV",
+   "autor": "neear0",
+   "datum": "2026-12-19T00:43:01+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/49460569f9c9a07b08fcc83fbe06d3b9155a6385",
+   "avatar": "https://avatars.githubusercontent.com/u/49129022?v=4",
+   "vetva": "02-backend",
+   "rodicia": [
+    "668eb15"
+   ]
+  },
+  {
+   "sha": "0dda301",
+   "sprava": "Merge remote-tracking branch 'origin/02-backend' into deployment-merge",
+   "autor": "neear0",
+   "datum": "2026-12-19T00:43:12+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/0dda3016cd80ad985283956a006c1ed1db9abc67",
+   "avatar": "https://avatars.githubusercontent.com/u/49129022?v=4",
+   "vetva": "deployment",
+   "rodicia": [
+    "2e9ce2c",
+    "4946056"
+   ]
+  },
+  {
+   "sha": "5a4b1ef",
+   "sprava": "Záverečná prezentácia a zápisnice č. 5 až 7 podľa Trella",
+   "autor": "neear0",
+   "datum": "2026-12-19T01:56:20+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/5a4b1efc330eee3a688f3cdc17a3a24dd7562694",
+   "avatar": "https://avatars.githubusercontent.com/u/49129022?v=4",
+   "vetva": "01-web-setup",
+   "rodicia": [
+    "ba29567"
+   ]
+  },
+  {
+   "sha": "46621dc",
+   "sprava": "Projektová prezentácia nahradila úvodnú, zápisnica č. 7 bez úloh",
+   "autor": "neear0",
+   "datum": "2026-12-19T02:05:29+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/46621dc24eeff61f7fd60aa745d520843a5d46ea",
+   "avatar": "https://avatars.githubusercontent.com/u/49129022?v=4",
+   "vetva": "01-web-setup",
+   "rodicia": [
+    "5a4b1ef"
+   ]
+  },
+  {
+   "sha": "21d0123",
+   "sprava": "Zápisnice č. 6 a 7: dátumy stretnutí",
+   "autor": "neear0",
+   "datum": "2026-12-19T02:06:16+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/21d01232f2f746000abe68a8155b99406102889f",
+   "avatar": "https://avatars.githubusercontent.com/u/49129022?v=4",
+   "vetva": "01-web-setup",
+   "rodicia": [
+    "46621dc"
+   ]
+  },
+  {
+   "sha": "3d2a2b9",
+   "sprava": "Pridanie podpory ZIP archivov pre analyzu projektov",
+   "autor": "Ondrej Potucek",
+   "datum": "2026-12-19T02:45:50+01:00",
+   "url": "https://github.com/neear0/team-projekt-5/commit/3d2a2b9b0be31caff483d2faaa40dcc0d2048422",
+   "avatar": "",
+   "vetva": "feature/zip-upload",
+   "rodicia": [
+    "2e9ce2c"
+   ]
   }
  ]
 }
